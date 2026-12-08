@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ogbonnaya Precious Okore · AI & Backend Engineer</title>
+<meta name="description" content="Ogbonnaya Precious Okore, a backend engineer moving into AI engineering. Builder of Linia, a live Nigerian budgeting app.">
+<meta property="og:title" content="Ogbonnaya Precious Okore · AI & Backend Engineer">
+<meta property="og:description" content="Backend engineer moving into AI engineering. Builder of Linia, a live Nigerian budgeting app.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><text x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='%23fff' text-anchor='middle'>OO</text></svg>">
+<style>
+  :root {
+    --bg: #fafaf9; --surface: #ffffff; --text: #18181b; --muted: #52525b;
+    --line: #e4e4e7; --accent: #0f766e; --accent-soft: #ccfbf1; --chip: #f4f4f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c0c0e; --surface: #151518; --text: #f4f4f5; --muted: #a1a1aa;
+      --line: #27272a; --accent: #2dd4bf; --accent-soft: #134e4a; --chip: #1f1f23;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  nav .brand { font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
+  nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; font-size: 14px; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--text); text-decoration: none; }
+  nav .brand { white-space: nowrap; }
+  @media (max-width: 640px) { nav ul li.opt { display: none; } }
+  @media (max-width: 400px) { nav .brand { font-size: 15px; } nav ul li:not(:last-child) { display: none; } }
+
+  header.hero { padding: 88px 20px 64px; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 20px; }
+  .lede { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 680px; margin: 0 0 32px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 15px;
+         border: 1px solid var(--line); color: var(--text); background: var(--surface); }
+  .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 48px; max-width: 640px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .stat b { display: block; font-size: 24px; letter-spacing: -0.02em; }
+  .stat span { font-size: 13px; color: var(--muted); }
+  @media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr; } .stat:last-child { grid-column: span 2; } }
+
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+
+  .feature { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+  .feature-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: baseline; }
+  .feature h3 { font-size: 22px; margin: 0; }
+  .meta { font-size: 14px; color: var(--muted); }
+  .feature p { margin: 12px 0 0; }
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+  @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+  .col { border-top: 2px solid var(--accent); padding-top: 12px; }
+  .col h4 { margin: 0 0 6px; font-size: 15px; }
+  .col p { margin: 0; font-size: 14px; color: var(--muted); }
+  .shots { display: grid; grid-template-columns: 1fr 1fr 2.6fr; gap: 14px; margin-top: 24px; align-items: start; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+  .shots figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  @media (max-width: 760px) { .shots { grid-template-columns: 1fr 1fr; } .shots figure:last-child { grid-column: span 2; } }
+  .timeline .card + .card { margin-top: 16px; }
+  ul.points { margin: 20px 0 0; padding-left: 20px; }
+  ul.points li { margin: 6px 0; }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; }
+  .card .tag { align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+               padding: 3px 9px; border-radius: 999px; margin-bottom: 12px; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+  .chips span { font-size: 12px; background: var(--chip); border: 1px solid var(--line); padding: 3px 9px; border-radius: 6px; color: var(--muted); }
+
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 32px; }
+  @media (max-width: 640px) { .skills { grid-template-columns: 1fr; } }
+  .skills h4 { margin: 0 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
+  .edu { display: grid; gap: 12px; }
+  .edu div { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: var(--surface);
+             border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+  .edu b { display: block; }
+  .edu span { color: var(--muted); font-size: 15px; }
+
+  .contact { text-align: center; padding: 72px 0; }
+  .contact h2 { font-size: 30px; }
+  .contact .cta { justify-content: center; margin-top: 20px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Ogbonnaya Precious Okore</a>
+    <ul>
+      <li class="opt"><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li class="opt"><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero wrap">
+    <p class="eyebrow">AI Engineer · Backend Engineer</p>
+    <h1>Ogbonnaya Precious Okore</h1>
+    <p class="lede">I build reliable software that handles real money, and I'm growing into AI engineering. I'm the developer behind <strong>Linia</strong>, a live Nigerian budgeting app, and I'm now building products where language models turn everyday input into safe, structured actions.</p>
+    <div class="cta">
+      <a class="btn primary" href="Ogbonnaya_Precious_Okore_CV.pdf" download>Download CV</a>
+      <a class="btn" href="mailto:ogbonnayaprecious111@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/precious-ogbonnaya-5bb105285" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/OGBx" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>75</b><span>active Linia users</span></div>
+      <div class="stat"><b>₦13M+</b><span>transaction volume processed</span></div>
+      <div class="stat"><b>3</b><span>apps shipped: API, mobile, admin</span></div>
+    </div>
+  </header>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Featured work</h2>
+      <p class="sub">Linia: a budgeting and payments app for Nigerians. I built the whole stack myself.</p>
+
+      <article class="feature">
+        <div class="feature-head">
+          <h3>Linia: budgets, wallets and transfers</h3>
+          <span class="meta">Software Developer · Mar 2026 – present · <a href="https://linia.cc" target="_blank" rel="noopener">linia.cc</a></span>
+        </div>
+        <p>Users get a bank account number, split their money into budget categories and wallets, and send bank transfers. Shared and business accounts can set member permissions and approval rules. The system is in production with 75 users and has processed over ₦13 million.</p>
+
+        <div class="cols">
+          <div class="col">
+            <h4>Backend API</h4>
+            <p>NestJS, Prisma and PostgreSQL. Virtual accounts, transfers and scheduled payouts through a banking partner, protected by database locks and duplicate-safe webhooks.</p>
+          </div>
+          <div class="col">
+            <h4>Mobile app</h4>
+            <p>Flutter with Riverpod. Secure token storage, biometric lock, and payment retries that can never charge twice. Covered by 350 automated tests.</p>
+          </div>
+          <div class="col">
+            <h4>Admin dashboard</h4>
+            <p>React and TypeScript. Role-based staff permissions, MFA for sensitive actions, KYC review, and risk and reconciliation tools, with every action audited.</p>
+          </div>
+        </div>
+
+        <div class="shots">
+          <figure><img src="images/linia-home.webp" alt="Linia mobile home screen showing balance, quick actions and transaction history" width="540" height="1200" loading="lazy"><figcaption>Mobile: home</figcaption></figure>
+          <figure><img src="images/linia-account-types.webp" alt="Linia mobile onboarding screen for choosing an individual, couple or corporate account" width="540" height="1200" loading="lazy"><figcaption>Mobile: account types</figcaption></figure>
+          <figure><img src="images/linia-admin.webp" alt="Linia admin dashboard reports workspace with sidebar navigation" width="1440" height="900" loading="lazy"><figcaption>Admin dashboard: audited reports (test data)</figcaption></figure>
+        </div>
+
+        <ul class="points">
+          <li>Money is stored as exact decimals and every debit is atomic, so concurrent requests cannot overspend a wallet.</li>
+          <li>Login uses argon2 password hashing and rotating refresh tokens that detect reuse; identity numbers are encrypted at rest.</li>
+          <li>Runs on AWS (ECS Fargate, RDS, S3, CloudFront), set up as code with CDK and deployed through GitHub Actions.</li>
+        </ul>
+      </article>
+
+      <article class="card" style="margin-top:16px">
+        <span class="tag">Internship</span>
+        <div class="feature-head">
+          <h3 style="margin:0 0 8px">Backend Engineering Intern, Genesys Tech Hub</h3>
+          <span class="meta">Codename: Learnable Internship (virtual) · 2023 cohort · completed June 2024</span>
+        </div>
+        <p>Completed the backend learning path of Genesys's Learnable internship, building server-side projects in a team setting. The certificate notes strong abilities to learn, collaborate and solve real-world problems.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="sub">Personal builds, including work with language models.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">AI</span>
+          <h3>SabiStock: AI shop ledger</h3>
+          <p>A shop owner says or types a sale, for example "3 Indomie and 2 Coke to Aisha, paid 1000". An LLM with structured outputs turns it into a draft sale. The server checks product IDs, quantities and payments before the owner confirms; a model response can never save a transaction by itself. Usage is rate-limited per account, and there is a non-AI fallback.</p>
+          <div class="chips"><span>OpenAI API</span><span>Structured outputs</span><span>Cloudflare Workers</span><span>D1 + Drizzle</span><span>TypeScript</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">Data</span>
+          <h3>AegisFX: market research terminal</h3>
+          <p>A forex research tool that scores trading setups with explainable, rule-based signals and runs paper backtests. A Windows collector sends price data to the server over signed, replay-protected requests, and stale feeds are rejected. It never places real trades.</p>
+          <div class="chips"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>React</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">EdTech</span>
+          <h3>CodeQuest & BLACKBOX: learn Python by playing</h3>
+          <p>Two story-driven browser games where beginners fix a space station by writing real Python. The code runs in the browser with Pyodide. Each answer is graded against several test inputs, and a built-in mentor gives hints based on the player's actual errors.</p>
+          <div class="chips"><span>Python</span><span>Pyodide</span><span>JavaScript</span><span>Automated grading</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">Logistics</span>
+          <h3>Dispatch Studio & SwiftDispatch</h3>
+          <p>Delivery dispatch simulators for Port Harcourt. Dispatch Studio creates requests, assigns the nearest free driver and tracks each delivery to completion. For SwiftDispatch, a team project, I worked on the customer, rider and admin screens with live maps.</p>
+          <div class="chips"><span>Node.js</span><span>React</span><span>Leaflet</span><span>FastAPI</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="sub">What I use day to day, and what I'm learning next.</p>
+      <div class="skills">
+        <div><h4>AI engineering</h4><div class="chips"><span>LLM APIs (OpenAI)</span><span>Structured outputs</span><span>Prompt design</span><span>Output validation</span><span>Python</span><span>Learning: ML fundamentals, RAG, evaluation</span></div></div>
+        <div><h4>Languages</h4><div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>SQL</span></div></div>
+        <div><h4>Backend</h4><div class="chips"><span>NestJS</span><span>Node.js</span><span>FastAPI</span><span>PostgreSQL</span><span>Prisma</span><span>SQLAlchemy</span><span>REST APIs</span><span>Webhooks</span><span>Auth & security</span></div></div>
+        <div><h4>Frontend & mobile</h4><div class="chips"><span>React</span><span>Vite</span><span>TanStack Query</span><span>Flutter</span><span>Riverpod</span></div></div>
+        <div><h4>Cloud & DevOps</h4><div class="chips"><span>AWS (ECS, RDS, S3, CloudFront, CDK)</span><span>Cloudflare Workers</span><span>Docker</span><span>GitHub Actions</span></div></div>
+        <div><h4>Testing</h4><div class="chips"><span>Jest</span><span>Vitest</span><span>Playwright</span><span>pytest</span><span>Flutter tests</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2 style="margin-bottom:24px">Education</h2>
+      <div class="edu">
+        <div><span><b>B.Sc. Urban and Regional Planning</b>University of Nigeria, Nsukka</span><span>2017 – 2023</span></div>
+        <div><span><b>Certificate of Completion, Backend Path</b>Genesys Learnable Internship (2023 cohort)</span><span>June 2024</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <p class="sub">I'm looking for an AI engineering internship. Remote preferred, and open to relocating.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ogbonnayaprecious111@gmail.com">ogbonnayaprecious111@gmail.com</a>
+        <a class="btn" href="https://wa.me/2349131798955" target="_blank" rel="noopener">WhatsApp / Call: +234 913 179 8955</a>
+        <a class="btn" href="https://www.linkedin.com/in/precious-ogbonnaya-5bb105285" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/OGBx" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="Ogbonnaya_Precious_Okore_CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Ogbonnaya Precious Okore</footer>
+</body>
+</html>

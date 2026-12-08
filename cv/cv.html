@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ogbonnaya Precious Okore - CV</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    width: 210mm; height: 297mm; padding: 11mm 14mm 9mm;
+    font: 9.3pt/1.33 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1c1c1e;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 21pt; letter-spacing: -0.01em; margin: 0; }
+  .role { font-size: 11pt; color: #0f766e; font-weight: 600; margin: 2px 0 5px; }
+  .contact { font-size: 9pt; color: #3f3f46; }
+  .contact span + span::before { content: "  |  "; color: #a1a1aa; }
+  h2 { font-size: 9.6pt; text-transform: uppercase; letter-spacing: .1em; color: #0f766e;
+       border-bottom: 1px solid #d4d4d8; padding-bottom: 2px; margin: 9px 0 4px; }
+  p { margin: 0; }
+  .entry { margin-bottom: 4px; }
+  .head { display: flex; justify-content: space-between; gap: 12px; }
+  .head b { font-size: 10pt; }
+  .head .when { color: #52525b; white-space: nowrap; font-size: 9pt; }
+  .org { color: #52525b; font-style: italic; }
+  ul { margin: 2px 0 0; padding-left: 14px; }
+  li { margin: 1px 0; }
+  .skills { display: grid; grid-template-columns: 34mm 1fr; gap: 2px 8px; }
+  .skills b { font-weight: 600; }
+  .tech { color: #52525b; font-size: 8.8pt; }
+</style>
+</head>
+<body>
+  <h1>OGBONNAYA PRECIOUS OKORE</h1>
+  <div class="role">AI Engineering Intern Candidate · Backend Engineer</div>
+  <div class="contact">
+    <span>Nigeria (open to remote)</span><span>+234 913 179 8955 (Call/WhatsApp)</span><span><a href="mailto:ogbonnayaprecious111@gmail.com">ogbonnayaprecious111@gmail.com</a></span><br><span><a href="https://www.linkedin.com/in/precious-ogbonnaya-5bb105285">linkedin.com/in/precious-ogbonnaya-5bb105285</a></span><span><a href="https://github.com/OGBx">github.com/OGBx</a></span><span><a href="https://ogbx.github.io">ogbx.github.io</a></span>
+  </div>
+
+  <h2>Profile</h2>
+  <p>Backend engineer moving into AI engineering. I built and run every part of Linia, a live Nigerian budgeting and payments app with 75 users and over ₦13 million in transactions: the NestJS API, the Flutter mobile app and the React admin dashboard, all on AWS. I have built LLM features that turn natural language into validated, structured actions, and I want an AI engineering internship where I can build reliable, well-tested AI products.</p>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="head"><b>Software Developer, Linia</b><span class="when">Mar 2026 – Present</span></div>
+    <div class="org">Budgeting and payments app · Sole developer of backend, mobile app and admin dashboard</div>
+    <ul>
+      <li>Built and shipped a production fintech platform with 75 users and ₦13M+ in transaction volume, handling virtual bank accounts, budgets, wallets, bank transfers and scheduled payouts through a banking-as-a-service partner.</li>
+      <li>Designed a NestJS + Prisma + PostgreSQL API with exact-decimal money handling, atomic locked debits, a transfer outbox and signature-verified, duplicate-safe webhooks; secured it with argon2, rotating JWT refresh tokens, transaction PINs and encrypted KYC data.</li>
+      <li>Built the Flutter mobile app (Riverpod, secure storage, biometric lock, retry-safe payments), covered by 350 automated tests.</li>
+      <li>Built a React/TypeScript admin dashboard with role-based staff permissions, MFA-gated sensitive actions, KYC review, risk and reconciliation tools, and a full audit trail.</li>
+      <li>Provisioned AWS infrastructure as code with CDK (ECS Fargate, RDS Multi-AZ, S3, CloudFront, CloudWatch) and automated deployments with GitHub Actions.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="head"><b>Backend Engineering Intern, Genesys Tech Hub</b><span class="when">2023 – Jun 2024</span></div>
+    <div class="org">Codename: Learnable Internship (virtual), 2023 cohort, Backend path</div>
+    <ul>
+      <li>Completed the backend learning path, building server-side projects collaboratively and earning a certificate of completion.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="entry">
+    <div class="head"><b>SabiStock: AI-assisted shop ledger</b><span class="when">2026</span></div>
+    <ul>
+      <li>Shop owners record sales by voice or text; an LLM with structured outputs (OpenAI Responses API) turns them into draft sales that the server validates before the owner confirms. Model output can never write to the ledger directly.</li>
+      <li>Per-account inference rate limits, a non-AI fallback and integer-kobo accounting. <span class="tech">TypeScript, Cloudflare Workers, D1, Drizzle</span></li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><b>AegisFX Intelligence: forex research terminal</b><span class="when">2026</span></div>
+    <ul>
+      <li>Explainable, rule-based signal scoring and paper backtesting over market data, with signed, replay-protected ingestion from a remote collector and stale-feed safeguards. <span class="tech">Python, FastAPI, PostgreSQL, SQLAlchemy, React</span></li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><b>CodeQuest &amp; BLACKBOX: games that teach Python</b><span class="when">2026</span></div>
+    <ul>
+      <li>Story-driven browser games where learners run real Python in the browser (Pyodide). Answers are auto-graded against varied test inputs, with adaptive hints based on each learner's errors. <span class="tech">Python, JavaScript, Pyodide</span></li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><b>Dispatch Studio &amp; SwiftDispatch: delivery simulators</b><span class="when">2026</span></div>
+    <ul>
+      <li>Nearest-driver matching and delivery lifecycle tracking for Port Harcourt. Contributed the customer, rider and admin screens with live maps to a team project. <span class="tech">Node.js, React, Leaflet, FastAPI</span></li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <b>AI engineering</b><span>LLM API integration (OpenAI), structured outputs and schema validation, prompt design, Python. Currently learning ML fundamentals, RAG and evaluation.</span>
+    <b>Languages</b><span>Python, TypeScript, JavaScript, Dart, SQL</span>
+    <b>Backend</b><span>NestJS, Node.js, FastAPI, PostgreSQL, Prisma, SQLAlchemy, REST APIs, webhooks, authentication</span>
+    <b>Frontend &amp; mobile</b><span>React, Vite, TanStack Query, Flutter, Riverpod</span>
+    <b>Cloud &amp; DevOps</b><span>AWS (ECS, RDS, S3, CloudFront, CDK), Cloudflare Workers, Docker, GitHub Actions</span>
+    <b>Testing</b><span>Jest, Vitest, Playwright, pytest, Flutter test</span>
+  </div>
+
+  <h2>Education &amp; Certification</h2>
+  <div class="entry">
+    <div class="head"><span><b>B.Sc. Urban and Regional Planning</b>, University of Nigeria, Nsukka</span><span class="when">2017 – 2023</span></div>
+    <div class="head"><span><b>Certificate of Completion, Backend Path</b>, Genesys Learnable Internship</span><span class="when">Jun 2024</span></div>
+  </div>
+
+</body>
+</html>
